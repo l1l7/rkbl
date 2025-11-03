@@ -1,0 +1,15 @@
+{
+  "name": "rkbl-site",
+  "version": "1.0.0",
+  "description": "RKBL - Karma Boxing League (Express + static frontend + JSON data)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "nanoid": "^4.0.0"
+  }
+}
